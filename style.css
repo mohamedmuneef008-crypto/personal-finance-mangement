@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+:root { font-family: Arial, sans-serif; color: #182230; background: #f3f6fb; }
+body { margin: 0; padding: 32px 16px; }
+.container { max-width: 850px; margin: auto; }
+header { margin-bottom: 24px; }
+h1 { margin: 6px 0; font-size: clamp(1.8rem, 5vw, 2.6rem); }
+h2 { margin-top: 0; }
+.eyebrow { color: #4566d5; font-size: .75rem; font-weight: bold; letter-spacing: .13em; }
+.muted, footer { color: #667085; }
+.summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 18px; }
+.card { background: white; border-radius: 14px; padding: 20px; box-shadow: 0 5px 22px #1b31500d; }
+.card p { margin: 0 0 10px; color: #667085; }
+.card h2 { margin-bottom: 0; font-size: 1.65rem; }
+.balance-card { background: #243b80; color: white; }
+.balance-card p { color: #dce5ff; }
+.income { color: #138a58; }
+.expense { color: #d04444; }
+.form-card, .history-card { margin-bottom: 18px; }
+label { display: block; margin: 14px 0 6px; font-weight: 600; font-size: .9rem; }
+input, select { width: 100%; padding: 12px; border: 1px solid #d0d5dd; border-radius: 8px; font: inherit; background: white; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+button { border: 0; border-radius: 8px; padding: 12px 18px; background: #3657c8; color: white; font-weight: bold; cursor: pointer; margin-top: 16px; }
+button:hover { background: #2946a9; }
+.history-heading { display: flex; align-items: center; justify-content: space-between; }
+.text-button { margin: 0; padding: 8px; background: transparent; color: #3657c8; }
+.text-button:hover { background: #eef2ff; }
+.transaction-list { list-style: none; padding: 0; margin: 0; }
+.transaction-list li { display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-top: 1px solid #eef0f4; }
+.transaction-list small { display: block; color: #667085; margin-top: 4px; }
+.amount-income { color: #138a58; font-weight: bold; }
+.amount-expense { color: #d04444; font-weight: bold; }
+.empty { color: #667085; }
+footer { text-align: center; font-size: .85rem; padding: 8px; }
+@media (max-width: 600px) {
+  body { padding: 22px 12px; }
+  .summary { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; gap: 0; }
+}
