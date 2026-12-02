@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Finance Manager</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">YOUR MONEY, MADE CLEAR</p>
+      <h1>Personal Finance Manager</h1>
+      <p class="muted">Track your income and expenses in one simple place.</p>
+    </header>
+
+    <section class="summary" aria-label="Account summary">
+      <article class="card balance-card">
+        <p>Total balance</p><h2 id="balance">₹0.00</h2>
+      </article>
+      <article class="card">
+        <p>Total income</p><h2 class="income" id="income">₹0.00</h2>
+      </article>
+      <article class="card">
+        <p>Total expenses</p><h2 class="expense" id="expenses">₹0.00</h2>
+      </article>
+    </section>
+
+    <section class="card form-card">
+      <h2>Add a transaction</h2>
+      <form id="transaction-form">
+        <label for="description">Description</label>
+        <input id="description" type="text" placeholder="e.g. Part-time salary" required maxlength="60">
+        <div class="form-row">
+          <div>
+            <label for="amount">Amount (₹)</label>
+            <input id="amount" type="number" min="0.01" step="0.01" placeholder="500" required>
+          </div>
+          <div>
+            <label for="type">Type</label>
+            <select id="type">
+              <option value="income">Income</option>
+              <option value="expense">Expense</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit">Add transaction</button>
+      </form>
+    </section>
+
+    <section class="card history-card">
+      <div class="history-heading">
+        <h2>Transaction history</h2>
+        <button id="clear-all" class="text-button" type="button">Clear all</button>
+      </div>
+      <ul id="transaction-list" class="transaction-list">
+        <li class="empty">No transactions yet. Add your first one above.</li>
+      </ul>
+    </section>
+    <footer>Demo project • Your data is saved in this browser only.</footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
